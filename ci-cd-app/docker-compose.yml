@@ -1,6 +1,4 @@
-﻿version: "3.8"
-
-services:
+﻿services:
   my-app:
     image: kginiatullina20/kginiatullina20-ci-cd:latest
     ports:
@@ -10,7 +8,7 @@ services:
   watchtower:
     image: containrrr/watchtower
     volumes:
-      - /var/run/docker.sock:/var/run/docker.sock
+      - \\.\pipe\docker_engine:\\.\pipe\docker_engine
     environment:
       - WATCHTOWER_POLL_INTERVAL=30
       - WATCHTOWER_CLEANUP=true
