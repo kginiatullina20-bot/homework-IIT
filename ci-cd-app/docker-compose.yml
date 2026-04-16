@@ -1,6 +1,6 @@
 ﻿services:
   my-app:
-    image: kginiatullina20/kginiatullina20-ci-cd:latest
+    image: kamsi1967/kginiatullina20-ci-cd:latest
     ports:
       - "3000:3000"
     restart: always
