@@ -22,4 +22,4 @@ jobs:
         uses: docker/build-push-action@v5
         with:
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/kginiatullina20-ci-cd:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/my-node-app:latest
